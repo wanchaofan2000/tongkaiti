@@ -88,11 +88,12 @@
   {\endlist}
   {\item}
 
-\defbibfilter{reportbooks}{category=ref1 or category=ref2 or category=ref9}
-\defbibfilter{reportforeign}{category=ref7 or category=ref8}
-
 \newcommand{\report@bibgroup}[2]{%
   \subsection{#1}%
+  \printbibliography[heading=none,env=report,resetnumbers=true,#2]%
+}
+\newcommand{\report@bibsubgroup}[2]{%
+  \subsubsection{#1}%
   \printbibliography[heading=none,env=report,resetnumbers=true,#2]%
 }
 \newcommand{\PrintReportBibliography}{%
@@ -103,15 +104,19 @@
     \section{主要参考文献}%
     \thispagestyle{postref}%
     \renewcommand*{\bibfont}{\setstretch{1.5}\normalfont\songti\fontsize{10.5bp}{12bp}\selectfont}%
-    \ifboolexpr{test {\ifcsdef{reportbibgroup@1}}
-      or test {\ifcsdef{reportbibgroup@2}} or test {\ifcsdef{reportbibgroup@9}}}
-      {\report@bibgroup{专著}{filter=reportbooks}}{}%
-    \ifcsdef{reportbibgroup@3}{\report@bibgroup{期刊论文}{category=ref3}}{}%
-    \ifcsdef{reportbibgroup@4}{\report@bibgroup{报纸文章}{category=ref4}}{}%
-    \ifboolexpr{test {\ifcsdef{reportbibgroup@7}} or test {\ifcsdef{reportbibgroup@8}}}
-      {\report@bibgroup{外文文献}{filter=reportforeign}}{}%
-    \ifcsdef{reportbibgroup@5}{\report@bibgroup{学位论文}{category=ref5}}{}%
-    \ifcsdef{reportbibgroup@6}{\report@bibgroup{电子资源}{category=ref6}}{}%
+    \ifcsdef{reportbibgroup@1}{\report@bibgroup{马克思主义经典文献}{category=ref1}}{}%
+    \ifcsdef{reportbibgroup@2}{\report@bibgroup{中文专著类文献}{category=ref2}}{}%
+    \ifcsdef{reportbibgroup@3}{\report@bibgroup{中文期刊类文献}{category=ref3}}{}%
+    \ifcsdef{reportbibgroup@4}{\report@bibgroup{报纸类文献}{category=ref4}}{}%
+    \ifcsdef{reportbibgroup@5}{\report@bibgroup{学位论文类文献}{category=ref5}}{}%
+    \ifcsdef{reportbibgroup@6}{\report@bibgroup{电子资源类文献}{category=ref6}}{}%
+    \ifboolexpr{test {\ifcsdef{reportbibgroup@7}}
+      or test {\ifcsdef{reportbibgroup@8}} or test {\ifcsdef{reportbibgroup@9}}}{%
+      \subsection{外文专著、文献及译著}%
+      \ifcsdef{reportbibgroup@7}{\report@bibsubgroup{外文专著}{category=ref7}}{}%
+      \ifcsdef{reportbibgroup@8}{\report@bibsubgroup{外文文献}{category=ref8}}{}%
+      \ifcsdef{reportbibgroup@9}{\report@bibsubgroup{译著}{category=ref9}}{}%
+    }{}%
     \clearpage
   \endgroup
 }
