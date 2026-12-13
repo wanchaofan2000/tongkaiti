@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.8)  29 NOV 2026 20:37
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.8)  13 DEC 2026 12:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2451,12 +2451,12 @@ LaTeX Font Warning: Font shape `OMX/cmex/m/n' in size <10.5> not available
 
 [1
 
-] [2]) (./tex/research_status.tex [3]
+] [2]) (./tex/research_status.tex [3] [4]
 Underfull \hbox (badness 4429) in paragraph at lines 36--36
 [][][]\TU/simsun.ttc(0)/m/n/10.5 胡 翼 青\TU/TimesNewRoman(0)/m/n/10.5 , \TU/simsun.ttc(0)/m/n/10.5 王 敏\TU/TimesNewRoman(0)/m/n/10.5 . \TU/simsun.ttc(0)/m/n/10.5 社 交 媒 体 与 人 际 交 往 的 轻 量 化 转 向[]\TU/TimesNewRoman(0)/m/n/10.5 J[]. \TU/simsun.ttc(0)/m/n/10.5 现 代 传 播 \TU/TimesNewRoman(0)/m/n/10.5 (\TU/simsun.ttc(0)/m/n/10.5 中 国 传 媒 大 学 学
  []
 
-[4] [5] [6]
+[5] [6]
 Underfull \hbox (badness 3758) in paragraph at lines 84--84
 [][][]\TU/simsun.ttc(0)/m/n/10.5 胡 正 荣\TU/TimesNewRoman(0)/m/n/10.5 , \TU/simsun.ttc(0)/m/n/10.5 李 继 东\TU/TimesNewRoman(0)/m/n/10.5 . \TU/simsun.ttc(0)/m/n/10.5 移 动 互 联 时 代 青 年 亚 文 化 传 播 与 主 流 价 值 引 导[]\TU/TimesNewRoman(0)/m/n/10.5 J[]. \TU/simsun.ttc(0)/m/n/10.5 新 闻 与 传 播 研
  []
@@ -2471,9 +2471,9 @@ Overfull \hbox (4.63603pt too wide) in paragraph at lines 163--172
 []\TU/simsun.ttc(0)/m/n/12.045 互 联 网 与 社 交 媒 体 大 幅 压 低 了 建 立 和 维 护 弱 连 接 交 往 的 门 槛。|  海 桑 思 韦 特  |（\TU/TimesNewRoman(0)/m/n/12.045 Haythorn-
  []
 
-[11] [12] [13] [14] [15] [16] [17]) (./tex/research_plan.tex [18] [19] [20] [21]) (./tex/work_plan.tex [22]) [23] [24
+[11] [12] [13] [14] [15] [16] [17]) (./tex/research_plan.tex [18] [19] [20] [21] [22] [23] [24]) (./tex/work_plan.tex [25]) [26] [27
 
-] [25] [26] [27] [28] [29] (./main.aux)
+] [28] [29] [30] [31] [32] (./main.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026/08/21>
@@ -2490,12 +2490,12 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 31816 strings out of 467614
- 700692 string characters out of 5421195
- 1695081 words of memory out of 5000000
- 60628 multiletter control sequences out of 15000+600000
- 648430 words of font info for 146 fonts, out of 8000000 for 9000
+ 31864 strings out of 467614
+ 703522 string characters out of 5421195
+ 1695100 words of memory out of 5000000
+ 60675 multiletter control sequences out of 15000+600000
+ 648438 words of font info for 147 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  107i,12n,110p,1745b,5473s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (32 pages, 788076 bytes).
+Output written on main.xdv (35 pages, 815188 bytes).
