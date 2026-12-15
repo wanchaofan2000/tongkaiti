@@ -19,153 +19,6 @@
 
 \refsection{0}
   \datalist[entry]{report/global//global/global/global}
-    \entry{lunlixue2020}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=b973547e6de64a19450d72bdc320fa1d}{%
-           family={{《伦理学》\kern-0.35em 编写组}},
-           familyi={《\bibinitperiod}}}%
-      }
-      \name{namea}{1}{}{%
-        {{hash=b973547e6de64a19450d72bdc320fa1d}{%
-           family={{《伦理学》\kern-0.35em 编写组}},
-           familyi={《\bibinitperiod}}}%
-      }
-      \list{language}{1}{%
-        {chinese}%
-      }
-      \list{location}{1}{%
-        {北京}%
-      }
-      \list{publisher}{1}{%
-        {高等教育出版社}%
-      }
-      \strng{namehash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{fullhash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{fullhashraw}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{bibnamehash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{authorbibnamehash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{authornamehash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{authorfullhash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{authorfullhashraw}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{nameabibnamehash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{nameanamehash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{nameafullhash}{b973547e6de64a19450d72bdc320fa1d}
-      \strng{nameafullhashraw}{b973547e6de64a19450d72bdc320fa1d}
-      \field{sortinit}{0}
-      \field{sortinithash}{c5602f03f17cc894ea7a6362c3cb0e13}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{edition}{\mbox{2}\mbox{版}}
-      \field{langid}{english}
-      \field{languageid}{chinese}
-      \field{lansortorder}{1}
-      \field{refgroup}{2}
-      \field{title}{伦理学}
-      \field{usera}{M}
-      \field{userd}{chinese}
-      \field{userf}{chinese}
-      \field{year}{2021}
-      \field{dateera}{ce}
-      \keyw{lunlixue2020}
-    \endentry
-    \entry{sixiangdaode2023}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=7676c2e90681ca624b4840f7ef4a9fc7}{%
-           family={{《思想道德与法治》\kern-0.35em 编写组}},
-           familyi={《\bibinitperiod}}}%
-      }
-      \name{namea}{1}{}{%
-        {{hash=7676c2e90681ca624b4840f7ef4a9fc7}{%
-           family={{《思想道德与法治》\kern-0.35em 编写组}},
-           familyi={《\bibinitperiod}}}%
-      }
-      \list{language}{1}{%
-        {chinese}%
-      }
-      \list{location}{1}{%
-        {北京}%
-      }
-      \list{publisher}{1}{%
-        {高等教育出版社}%
-      }
-      \strng{namehash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{fullhash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{fullhashraw}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{bibnamehash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{authorbibnamehash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{authornamehash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{authorfullhash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{authorfullhashraw}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{nameabibnamehash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{nameanamehash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{nameafullhash}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \strng{nameafullhashraw}{7676c2e90681ca624b4840f7ef4a9fc7}
-      \field{sortinit}{0}
-      \field{sortinithash}{c5602f03f17cc894ea7a6362c3cb0e13}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{edition}{\mbox{2023}\mbox{年版}}
-      \field{langid}{english}
-      \field{languageid}{chinese}
-      \field{lansortorder}{1}
-      \field{refgroup}{2}
-      \field{title}{思想道德与法治}
-      \field{usera}{M}
-      \field{userd}{chinese}
-      \field{userf}{chinese}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \keyw{sixiangdaode2023}
-    \endentry
-    \entry{sizheng2018}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=488d7a223aed1406a08ef368569c5f78}{%
-           family={{《思想政治教育学原理》\kern-0.35em 编写组}},
-           familyi={《\bibinitperiod}}}%
-      }
-      \name{namea}{1}{}{%
-        {{hash=488d7a223aed1406a08ef368569c5f78}{%
-           family={{《思想政治教育学原理》\kern-0.35em 编写组}},
-           familyi={《\bibinitperiod}}}%
-      }
-      \list{language}{1}{%
-        {chinese}%
-      }
-      \list{location}{1}{%
-        {北京}%
-      }
-      \list{publisher}{1}{%
-        {高等教育出版社}%
-      }
-      \strng{namehash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{fullhash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{fullhashraw}{488d7a223aed1406a08ef368569c5f78}
-      \strng{bibnamehash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{authorbibnamehash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{authornamehash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{authorfullhash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{authorfullhashraw}{488d7a223aed1406a08ef368569c5f78}
-      \strng{nameabibnamehash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{nameanamehash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{nameafullhash}{488d7a223aed1406a08ef368569c5f78}
-      \strng{nameafullhashraw}{488d7a223aed1406a08ef368569c5f78}
-      \field{sortinit}{0}
-      \field{sortinithash}{c5602f03f17cc894ea7a6362c3cb0e13}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{edition}{\mbox{2}\mbox{版}}
-      \field{langid}{english}
-      \field{languageid}{chinese}
-      \field{lansortorder}{1}
-      \field{refgroup}{2}
-      \field{title}{思想政治教育学原理}
-      \field{usera}{M}
-      \field{userd}{chinese}
-      \field{userf}{chinese}
-      \field{year}{2018}
-      \field{dateera}{ce}
-      \keyw{sizheng2018}
-    \endentry
     \entry{MarxEngels2009}{book}{}{}
       \name{author}{2}{}{%
         {{hash=d85796e00c132fe3ededd9cd57a48689}{%
@@ -204,6 +57,7 @@
       \strng{nameanamehash}{14a7fe99c78ba013988f40cd2d600559}
       \strng{nameafullhash}{2aa2dfdefc5c5f422775f58631165542}
       \strng{nameafullhashraw}{2aa2dfdefc5c5f422775f58631165542}
+      \field{extraname}{1}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
@@ -219,6 +73,208 @@
       \field{year}{2009}
       \field{dateera}{ce}
       \keyw{MarxEngels2009}
+    \endentry
+    \entry{MarxEngels2009_v8}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=d85796e00c132fe3ededd9cd57a48689}{%
+           family={马克思},
+           familyi={马\bibinitperiod}}}%
+        {{hash=84b06a70c8544ae8c9e9b609baef79ed}{%
+           family={恩格斯},
+           familyi={恩\bibinitperiod}}}%
+      }
+      \name{namea}{2}{}{%
+        {{hash=d85796e00c132fe3ededd9cd57a48689}{%
+           family={马克思},
+           familyi={马\bibinitperiod}}}%
+        {{hash=84b06a70c8544ae8c9e9b609baef79ed}{%
+           family={恩格斯},
+           familyi={恩\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {人民出版社}%
+      }
+      \strng{namehash}{14a7fe99c78ba013988f40cd2d600559}
+      \strng{fullhash}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{fullhashraw}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{bibnamehash}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{authorbibnamehash}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{authornamehash}{14a7fe99c78ba013988f40cd2d600559}
+      \strng{authorfullhash}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{authorfullhashraw}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{nameabibnamehash}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{nameanamehash}{14a7fe99c78ba013988f40cd2d600559}
+      \strng{nameafullhash}{2aa2dfdefc5c5f422775f58631165542}
+      \strng{nameafullhashraw}{2aa2dfdefc5c5f422775f58631165542}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{1}
+      \field{title}{马克思恩格斯文集(第8卷)}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \keyw{MarxEngels2009_v8}
+    \endentry
+    \entry{Lenin2012_v4}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=7746ec3a665d7e77abc5a1301e22f8af}{%
+           family={列宁},
+           familyi={列\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=7746ec3a665d7e77abc5a1301e22f8af}{%
+           family={列宁},
+           familyi={列\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {人民出版社}%
+      }
+      \strng{namehash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{fullhash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{fullhashraw}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{bibnamehash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{authorbibnamehash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{authornamehash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{authorfullhash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{authorfullhashraw}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{nameabibnamehash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{nameanamehash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{nameafullhash}{7746ec3a665d7e77abc5a1301e22f8af}
+      \strng{nameafullhashraw}{7746ec3a665d7e77abc5a1301e22f8af}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{\mbox{3}\mbox{版}}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{1}
+      \field{title}{列宁选集(第4卷)}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \keyw{Lenin2012_v4}
+    \endentry
+    \entry{Xi2023_XuanDu1}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1fa2bf8c04ffcaf2a134736add6150c6}{%
+           family={习近平},
+           familyi={习\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=1fa2bf8c04ffcaf2a134736add6150c6}{%
+           family={习近平},
+           familyi={习\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {人民出版社}%
+      }
+      \strng{namehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{fullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{fullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{bibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorbibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authornamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorfullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorfullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameabibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameanamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameafullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameafullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{1}
+      \field{title}{习近平著作选读(第1卷)}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \keyw{Xi2023_XuanDu1}
+    \endentry
+    \entry{Xi2023_XuanDu2}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1fa2bf8c04ffcaf2a134736add6150c6}{%
+           family={习近平},
+           familyi={习\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=1fa2bf8c04ffcaf2a134736add6150c6}{%
+           family={习近平},
+           familyi={习\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {人民出版社}%
+      }
+      \strng{namehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{fullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{fullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{bibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorbibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authornamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorfullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorfullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameabibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameanamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameafullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameafullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{1}
+      \field{title}{习近平著作选读(第2卷)}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \keyw{Xi2023_XuanDu2}
     \endentry
     \entry{Xi2014}{book}{}{}
       \name{author}{1}{}{%
@@ -252,7 +308,7 @@
       \strng{nameanamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
       \strng{nameafullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
       \strng{nameafullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
-      \field{extraname}{1}
+      \field{extraname}{3}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -268,6 +324,55 @@
       \field{year}{2014}
       \field{dateera}{ce}
       \keyw{Xi2014}
+    \endentry
+    \entry{Xi2020}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1fa2bf8c04ffcaf2a134736add6150c6}{%
+           family={习近平},
+           familyi={习\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=1fa2bf8c04ffcaf2a134736add6150c6}{%
+           family={习近平},
+           familyi={习\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {人民出版社}%
+      }
+      \strng{namehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{fullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{fullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{bibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorbibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authornamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorfullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{authorfullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameabibnamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameanamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameafullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \strng{nameafullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
+      \field{extraname}{4}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{1}
+      \field{title}{思政课是落实立德树人根本任务的关键课程}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \keyw{Xi2020}
     \endentry
     \entry{Xi2022}{book}{}{}
       \name{author}{1}{}{%
@@ -301,7 +406,7 @@
       \strng{nameanamehash}{1fa2bf8c04ffcaf2a134736add6150c6}
       \strng{nameafullhash}{1fa2bf8c04ffcaf2a134736add6150c6}
       \strng{nameafullhashraw}{1fa2bf8c04ffcaf2a134736add6150c6}
-      \field{extraname}{2}
+      \field{extraname}{5}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -317,6 +422,54 @@
       \field{year}{2022}
       \field{dateera}{ce}
       \keyw{Xi2022}
+    \endentry
+    \entry{xi2017wenhua}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1fe1b3bc74332d99045114b0a04c167f}{%
+           family={{中共中央文献研究室}},
+           familyi={中\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=1fe1b3bc74332d99045114b0a04c167f}{%
+           family={{中共中央文献研究室}},
+           familyi={中\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {中央文献出版社}%
+      }
+      \strng{namehash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{fullhash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{fullhashraw}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{bibnamehash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{authorbibnamehash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{authornamehash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{authorfullhash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{authorfullhashraw}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{nameabibnamehash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{nameanamehash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{nameafullhash}{1fe1b3bc74332d99045114b0a04c167f}
+      \strng{nameafullhashraw}{1fe1b3bc74332d99045114b0a04c167f}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{1}
+      \field{title}{习近平关于社会主义文化建设论述摘编}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \keyw{xi2017wenhua}
     \endentry
     \entry{Arnett2000}{article}{}{}
       \name{author}{1}{}{%
@@ -930,16 +1083,15 @@
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{isbn}{978-7-5201-8460-1}
       \field{langid}{english}
       \field{languageid}{chinese}
       \field{lansortorder}{1}
       \field{refgroup}{2}
-      \field{title}{关系社会学理论与研究}
+      \field{title}{关系社会学:理论与研究}
       \field{usera}{M}
       \field{userd}{chinese}
       \field{userf}{chinese}
-      \field{year}{2021}
+      \field{year}{2011}
       \field{dateera}{ce}
       \keyw{Bian2021}
     \endentry
@@ -1232,6 +1384,53 @@
       \field{pages}{45\bibrangedash 53}
       \range{pages}{9}
       \keyw{ChenJiao2024}
+    \endentry
+    \entry{ChenShuai2020}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=dcebd7211046bd352281dadb63531ae7}{%
+           family={陈帅},
+           familyi={陈\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=dcebd7211046bd352281dadb63531ae7}{%
+           family={陈帅},
+           familyi={陈\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \strng{namehash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{fullhash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{fullhashraw}{dcebd7211046bd352281dadb63531ae7}
+      \strng{bibnamehash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{authorbibnamehash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{authornamehash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{authorfullhash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{authorfullhashraw}{dcebd7211046bd352281dadb63531ae7}
+      \strng{nameabibnamehash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{nameanamehash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{nameafullhash}{dcebd7211046bd352281dadb63531ae7}
+      \strng{nameafullhashraw}{dcebd7211046bd352281dadb63531ae7}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1002-9931}
+      \field{journaltitle}{中国青年研究}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{number}{11}
+      \field{refgroup}{3}
+      \field{title}{论当代青年的圈层认同感的话语建构}
+      \field{usera}{J}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{pages}{80\bibrangedash 86}
+      \range{pages}{7}
+      \keyw{ChenShuai2020}
     \endentry
     \entry{Chetty2022}{article}{}{}
       \name{author}{22}{}{%
@@ -2601,6 +2800,59 @@
       \endverb
       \keyw{Haythornthwaite2005}
     \endentry
+    \entry{HuXiaowu2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=9e7debdddc26c7007293d7239413e035}{%
+           family={胡小武},
+           familyi={胡\bibinitperiod}}}%
+        {{hash=28cacf9c632091a78ade63b34dcffaf1}{%
+           family={韩天泽},
+           familyi={韩\bibinitperiod}}}%
+      }
+      \name{namea}{2}{}{%
+        {{hash=9e7debdddc26c7007293d7239413e035}{%
+           family={胡小武},
+           familyi={胡\bibinitperiod}}}%
+        {{hash=28cacf9c632091a78ade63b34dcffaf1}{%
+           family={韩天泽},
+           familyi={韩\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \strng{namehash}{511c455f83bfa3548b976b86856d4ab2}
+      \strng{fullhash}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{fullhashraw}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{bibnamehash}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{authorbibnamehash}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{authornamehash}{511c455f83bfa3548b976b86856d4ab2}
+      \strng{authorfullhash}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{authorfullhashraw}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{nameabibnamehash}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{nameanamehash}{511c455f83bfa3548b976b86856d4ab2}
+      \strng{nameafullhash}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \strng{nameafullhashraw}{b929eb82c7e8cbc7c2db0f96bb37438f}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1002-9931}
+      \field{journaltitle}{中国青年研究}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{number}{05}
+      \field{refgroup}{3}
+      \field{title}{青年“断亲”:何以发生?何去何从?}
+      \field{usera}{J}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{37\bibrangedash 43}
+      \range{pages}{7}
+      \keyw{HuXiaowu2022}
+    \endentry
     \entry{Hu2019}{article}{}{}
       \name{author}{2}{}{%
         {{hash=e7687b7f493770aff4abbf2c09844161}{%
@@ -3065,6 +3317,122 @@
       \range{pages}{8}
       \keyw{Li2021}
     \endentry
+    \entry{LiDeshun2013}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=9e7bbfd0fdce92042f8296940d8afe10}{%
+           family={李德顺},
+           familyi={李\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=9e7bbfd0fdce92042f8296940d8afe10}{%
+           family={李德顺},
+           familyi={李\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {中国人民大学出版社}%
+      }
+      \strng{namehash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{fullhash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{fullhashraw}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{bibnamehash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{authorbibnamehash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{authornamehash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{authorfullhash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{authorfullhashraw}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{nameabibnamehash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{nameanamehash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{nameafullhash}{9e7bbfd0fdce92042f8296940d8afe10}
+      \strng{nameafullhashraw}{9e7bbfd0fdce92042f8296940d8afe10}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{\mbox{3}\mbox{版}}
+      \field{isbn}{978-7-300-17559-1}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{2}
+      \field{title}{价值论:一种主体性的研究}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2013}
+      \field{dateera}{ce}
+      \keyw{LiDeshun2013}
+    \endentry
+    \entry{LianShuailei2017}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=6c74512b88393a4e647fc5beb5a18e71}{%
+           family={连帅磊},
+           familyi={连\bibinitperiod}}}%
+        {{hash=e0c2fd2581bbccf05b40bbbd22691fe6}{%
+           family={孙晓军},
+           familyi={孙\bibinitperiod}}}%
+        {{hash=29b8d57f5bf7c299e574f602c1034703}{%
+           family={牛更枫},
+           familyi={牛\bibinitperiod}}}%
+        {{hash=a6ad7f675bcb4b463466058b545d682d}{%
+           family={周宗奎},
+           familyi={周\bibinitperiod}}}%
+      }
+      \name{namea}{4}{}{%
+        {{hash=6c74512b88393a4e647fc5beb5a18e71}{%
+           family={连帅磊},
+           familyi={连\bibinitperiod}}}%
+        {{hash=e0c2fd2581bbccf05b40bbbd22691fe6}{%
+           family={孙晓军},
+           familyi={孙\bibinitperiod}}}%
+        {{hash=29b8d57f5bf7c299e574f602c1034703}{%
+           family={牛更枫},
+           familyi={牛\bibinitperiod}}}%
+        {{hash=a6ad7f675bcb4b463466058b545d682d}{%
+           family={周宗奎},
+           familyi={周\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \strng{namehash}{d85a321da9e235bd0c7181437c14441c}
+      \strng{fullhash}{1ca4f83dbd782ea5b9b43256272a1beb}
+      \strng{fullhashraw}{1ca4f83dbd782ea5b9b43256272a1beb}
+      \strng{bibnamehash}{9136730563c5c93a2229a58a03d16ae6}
+      \strng{authorbibnamehash}{9136730563c5c93a2229a58a03d16ae6}
+      \strng{authornamehash}{d85a321da9e235bd0c7181437c14441c}
+      \strng{authorfullhash}{1ca4f83dbd782ea5b9b43256272a1beb}
+      \strng{authorfullhashraw}{1ca4f83dbd782ea5b9b43256272a1beb}
+      \strng{nameabibnamehash}{9136730563c5c93a2229a58a03d16ae6}
+      \strng{nameanamehash}{d85a321da9e235bd0c7181437c14441c}
+      \strng{nameafullhash}{1ca4f83dbd782ea5b9b43256272a1beb}
+      \strng{nameafullhashraw}{1ca4f83dbd782ea5b9b43256272a1beb}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0439-755X}
+      \field{journaltitle}{心理学报}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{number}{07}
+      \field{refgroup}{3}
+      \field{title}{社交网站中的上行社会比较与抑郁的关系:一个有调节的中介模型及性别差异}
+      \field{usera}{J}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{volume}{49}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{941\bibrangedash 952}
+      \range{pages}{12}
+      \keyw{LianShuailei2017}
+    \endentry
     \entry{Lian2024a}{article}{}{}
       \name{author}{1}{}{%
         {{hash=c494a0010a33983374fac24ebd4211de}{%
@@ -3369,6 +3737,59 @@
       \field{pages}{60\bibrangedash 71}
       \range{pages}{12}
       \keyw{LiuQingqi2017}
+    \endentry
+    \entry{LiuWei2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2f02a07fbc41884903d6bf3937f6ab0c}{%
+           family={刘威},
+           familyi={刘\bibinitperiod}}}%
+        {{hash=d8eb044d892b776c1dc76a9eaf77cfe3}{%
+           family={温暖},
+           familyi={温\bibinitperiod}}}%
+      }
+      \name{namea}{2}{}{%
+        {{hash=2f02a07fbc41884903d6bf3937f6ab0c}{%
+           family={刘威},
+           familyi={刘\bibinitperiod}}}%
+        {{hash=d8eb044d892b776c1dc76a9eaf77cfe3}{%
+           family={温暖},
+           familyi={温\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \strng{namehash}{d6a011563a4027b62bdbf7b4fedc32d7}
+      \strng{fullhash}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{fullhashraw}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{bibnamehash}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{authorbibnamehash}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{authornamehash}{d6a011563a4027b62bdbf7b4fedc32d7}
+      \strng{authorfullhash}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{authorfullhashraw}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{nameabibnamehash}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{nameanamehash}{d6a011563a4027b62bdbf7b4fedc32d7}
+      \strng{nameafullhash}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \strng{nameafullhashraw}{f2b81e7b61b51bb8cc23b0fc58371d39}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1002-9931}
+      \field{journaltitle}{中国青年研究}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{number}{06}
+      \field{refgroup}{3}
+      \field{title}{从“快乐水”到“社交货币”——{Z}世代新式茶饮消费的社会学分析}
+      \field{usera}{J}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{92\bibrangedash 100}
+      \range{pages}{9}
+      \keyw{LiuWei2022}
     \endentry
     \entry{Lu2022}{article}{}{}
       \name{author}{2}{}{%
@@ -4833,7 +5254,6 @@
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{isbn}{978-7-01-012474-2}
       \field{langid}{english}
       \field{languageid}{chinese}
       \field{lansortorder}{1}
@@ -4842,7 +5262,7 @@
       \field{usera}{M}
       \field{userd}{chinese}
       \field{userf}{chinese}
-      \field{year}{2013}
+      \field{year}{2005}
       \field{dateera}{ce}
       \keyw{Shen2013}
     \endentry
@@ -5507,6 +5927,55 @@
       \endverb
       \keyw{Wineburg2022}
     \endentry
+    \entry{WuQiantao2023}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=82c1a03a4d6e30b6c2aa7c6d4a7499e3}{%
+           family={吴潜涛},
+           familyi={吴\bibinitperiod}}}%
+      }
+      \name{namea}{1}{}{%
+        {{hash=82c1a03a4d6e30b6c2aa7c6d4a7499e3}{%
+           family={吴潜涛},
+           familyi={吴\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \list{location}{1}{%
+        {北京}%
+      }
+      \list{publisher}{1}{%
+        {中国人民大学出版社}%
+      }
+      \strng{namehash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{fullhash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{fullhashraw}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{bibnamehash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{authorbibnamehash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{authornamehash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{authorfullhash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{authorfullhashraw}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{nameabibnamehash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{nameanamehash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{nameafullhash}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \strng{nameafullhashraw}{82c1a03a4d6e30b6c2aa7c6d4a7499e3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-7-300-31620-8}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{refgroup}{2}
+      \field{title}{社会主义核心价值观基本理念研究}
+      \field{usera}{M}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \keyw{WuQiantao2023}
+    \endentry
     \entry{XLXD201203004}{article}{}{}
       \name{author}{2}{}{%
         {{hash=5a50fd8f0d2a03b19e1a00c7303d0f59}{%
@@ -5597,12 +6066,11 @@
       \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{isbn}{978-7-303-25612-9}
       \field{langid}{english}
       \field{languageid}{chinese}
       \field{lansortorder}{1}
       \field{refgroup}{2}
-      \field{title}{社会治理心理学与青年社会心态研究}
+      \field{title}{社会治理心理学与社会心理服务}
       \field{usera}{M}
       \field{userd}{chinese}
       \field{userf}{chinese}
@@ -5716,6 +6184,59 @@
       \field{pages}{117\bibrangedash 128}
       \range{pages}{12}
       \keyw{XuanChangchun2024}
+    \endentry
+    \entry{XueShen2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=4a5290c3ee664b5db4a86ab13d40ea57}{%
+           family={薛深},
+           familyi={薛\bibinitperiod}}}%
+        {{hash=257dc6f1ece27814bcfdf0d44e49b731}{%
+           family={吴小芳},
+           familyi={吴\bibinitperiod}}}%
+      }
+      \name{namea}{2}{}{%
+        {{hash=4a5290c3ee664b5db4a86ab13d40ea57}{%
+           family={薛深},
+           familyi={薛\bibinitperiod}}}%
+        {{hash=257dc6f1ece27814bcfdf0d44e49b731}{%
+           family={吴小芳},
+           familyi={吴\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {chinese}%
+      }
+      \strng{namehash}{66d5e93e9133fbe24e77790cb07bf9cf}
+      \strng{fullhash}{12fbcc49b4e241110450a674b14d560c}
+      \strng{fullhashraw}{12fbcc49b4e241110450a674b14d560c}
+      \strng{bibnamehash}{12fbcc49b4e241110450a674b14d560c}
+      \strng{authorbibnamehash}{12fbcc49b4e241110450a674b14d560c}
+      \strng{authornamehash}{66d5e93e9133fbe24e77790cb07bf9cf}
+      \strng{authorfullhash}{12fbcc49b4e241110450a674b14d560c}
+      \strng{authorfullhashraw}{12fbcc49b4e241110450a674b14d560c}
+      \strng{nameabibnamehash}{12fbcc49b4e241110450a674b14d560c}
+      \strng{nameanamehash}{66d5e93e9133fbe24e77790cb07bf9cf}
+      \strng{nameafullhash}{12fbcc49b4e241110450a674b14d560c}
+      \strng{nameafullhashraw}{12fbcc49b4e241110450a674b14d560c}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1002-9931}
+      \field{journaltitle}{中国青年研究}
+      \field{langid}{english}
+      \field{languageid}{chinese}
+      \field{lansortorder}{1}
+      \field{number}{05}
+      \field{refgroup}{3}
+      \field{title}{仓位流变:青年群体搭子社交的实践考察}
+      \field{usera}{J}
+      \field{userd}{chinese}
+      \field{userf}{chinese}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{pages}{88\bibrangedash 93+118}
+      \range{pages}{-1}
+      \keyw{XueShen2024}
     \endentry
     \entry{Yang2023}{article}{}{}
       \name{author}{1}{}{%
@@ -6330,61 +6851,6 @@
       \endverb
       \keyw{CPCC2017_Plan}
     \endentry
-    \entry{Xi2018_Speech}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=1544873b06c5f2f383731454c02cc79f}{%
-           family={{中华人民共和国中央人民政府}},
-           familyi={中\bibinitperiod}}}%
-      }
-      \name{namea}{1}{}{%
-        {{hash=1544873b06c5f2f383731454c02cc79f}{%
-           family={{中华人民共和国中央人民政府}},
-           familyi={中\bibinitperiod}}}%
-      }
-      \list{language}{1}{%
-        {chinese}%
-      }
-      \strng{namehash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{fullhash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{fullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \strng{bibnamehash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{authorbibnamehash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{authornamehash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{authorfullhash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{authorfullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \strng{nameabibnamehash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{nameanamehash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{nameafullhash}{1544873b06c5f2f383731454c02cc79f}
-      \strng{nameafullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \field{extraname}{3}
-      \field{sortinit}{Z}
-      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{10}
-      \field{langid}{english}
-      \field{languageid}{chinese}
-      \field{lansortorder}{1}
-      \field{month}{9}
-      \field{refgroup}{6}
-      \field{title}{习近平出席全国教育大会并发表重要讲话}
-      \field{urlday}{25}
-      \field{urlmonth}{11}
-      \field{urlyear}{2026}
-      \field{usera}{EB}
-      \field{userd}{chinese}
-      \field{userf}{chinese}
-      \field{year}{2018}
-      \field{dateera}{ce}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.gov.cn/xinwen/2018-09/10/content_5320835.htm
-      \endverb
-      \verb{url}
-      \verb https://www.gov.cn/xinwen/2018-09/10/content_5320835.htm
-      \endverb
-      \keyw{Xi2018_Speech}
-    \endentry
     \entry{gangyao2019}{online}{}{}
       \name{author}{1}{}{%
         {{hash=1544873b06c5f2f383731454c02cc79f}{%
@@ -6411,7 +6877,7 @@
       \strng{nameanamehash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \field{extraname}{4}
+      \field{extraname}{3}
       \field{sortinit}{Z}
       \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
       \field{labelnamesource}{author}
@@ -6466,7 +6932,7 @@
       \strng{nameanamehash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \field{extraname}{5}
+      \field{extraname}{4}
       \field{sortinit}{Z}
       \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
       \field{labelnamesource}{author}
@@ -6521,7 +6987,7 @@
       \strng{nameanamehash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \field{extraname}{6}
+      \field{extraname}{5}
       \field{sortinit}{Z}
       \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
       \field{labelnamesource}{author}
@@ -6576,7 +7042,7 @@
       \strng{nameanamehash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhash}{1544873b06c5f2f383731454c02cc79f}
       \strng{nameafullhashraw}{1544873b06c5f2f383731454c02cc79f}
-      \field{extraname}{7}
+      \field{extraname}{6}
       \field{sortinit}{Z}
       \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
       \field{labelnamesource}{author}

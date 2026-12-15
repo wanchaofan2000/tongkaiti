@@ -21,14 +21,14 @@
 }
 \ExecuteBibliographyOptions{sorting=report}
 
-% 中文条目使用范例的紧凑标点。外文姓名与著录单元保留空格。
-\newcommand*{\reportbibspace}{\iffieldequalstr{userd}{chinese}{}{\addspace}}
+% 中文条目使用范例的紧凑标点，并在标点后提供零宽断行点，防止卷期页码整块换行拉大字距；外文保留空格。
+\newcommand*{\reportbibspace}{\iffieldequalstr{userd}{chinese}{\allowbreak}{\addspace}}
 \newcommand*{\reportbibcomma}{\addcomma\reportbibspace}
 \renewcommand*{\newunitpunct}{\addperiod\reportbibspace}
 \renewcommand*{\subtitlepunct}{\addcolon\reportbibspace}
 \renewcommand*{\publocpunct}{\addcolon\reportbibspace}
 \renewcommand*{\pubdatadelim}{\setunit*{\reportbibcomma}}
-\renewcommand*{\bibpagespunct}{\addcolon}
+\renewcommand*{\bibpagespunct}{\addcolon\allowbreak}
 \DeclareDelimFormat[bib,biblist]{multinamedelim}{\reportbibcomma}
 \DeclareDelimFormat[bib,biblist]{finalnamedelim}{\reportbibcomma}
 \DeclareDelimFormat[bib,biblist]{andothersdelim}{%
@@ -44,7 +44,10 @@
 % DOI 保留在数据里。排版时也避免仅凭 DOI 追加 /OL。
 \AtEveryBibitem{\clearfield{doi}}
 \AtEveryCitekey{\clearfield{doi}}
-\AtBeginBibliography{\interlinepenalty=10000\relax}
+\setcounter{biburlnumpenalty}{9000}
+\setcounter{biburllcpenalty}{9000}
+\setcounter{biburlucpenalty}{9000}
+\AtBeginBibliography{\interlinepenalty=10000\setlength{\emergencystretch}{2em}\relax}
 
 \forcsvlist{\DeclareBibliographyCategory}{ref1,ref2,ref3,ref4,ref5,ref6,ref7,ref8,ref9}
 \AtDataInput{%
@@ -55,24 +58,35 @@
 }
 
 \makeatletter
-% 脚注的完整著录复用文末的作者人数与姓名分隔符。
+% 脚注的完整著录复用文末的作者人数与姓名分隔符，并支持 \footcite[页码]{key} 输出“:页码.”。
+\newcommand*{\report@postnote}{}
 \DeclareCiteCommand{\report@fullcite}
   {\defcounter{maxnames}{\blx@maxbibnames}%
-   \defcounter{minnames}{\blx@minbibnames}%
-   \usebibmacro{prenote}}
-  {\usedriver{\delimcontext{bib}\DeclareNameAlias{sortname}{default}}{\thefield{entrytype}}}
+   \defcounter{minnames}{\blx@minbibnames}}
+  {\usedriver{\delimcontext{bib}\DeclareNameAlias{sortname}{default}}{\thefield{entrytype}}%
+   \unspace
+   \ifdefempty{\report@postnote}{}{:\allowbreak\report@postnote\unspace}%
+   \nobreak.}
   {\multicitedelim}
-  {\usebibmacro{postnote}}
+  {\nopunct}
 
-\newcommand{\report@footcite}[1]{%
+\newcommand{\report@footciteone}[2]{%
   \begingroup
     \setlength{\footnotesep}{8.5bp}%
     \def\thempfn{[\arabic{\@mpfn}]}%
     \def\@makefnmark{\textsuperscript{\@thefnmark}}%
-    \footnote{\songti\fontsize{10.5pt}{10.5pt}\selectfont\report@fullcite{#1}.}%
+    \footnote{\songti\fontsize{10.5pt}{10.5pt}\selectfont
+      \setlength{\emergencystretch}{2em}%
+      \def\report@postnote{#1}%
+      \report@fullcite{#2}}%
   \endgroup
 }
-\renewrobustcmd*{\footcite}[1]{\forcsvlist{\report@footcite}{#1}}
+\newcommand{\report@footcite}[1]{\report@footciteone{}{#1}}
+\renewrobustcmd*{\footcite}[2][]{%
+  \ifblank{#1}
+    {\forcsvlist{\report@footcite}{#2}}
+    {\report@footciteone{#1}{#2}}%
+}
 
 \defbibenvironment{report}
   {\list{\mkbibbrackets{\printfield{labelnumber}}}{%
