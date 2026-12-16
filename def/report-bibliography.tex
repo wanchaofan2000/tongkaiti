@@ -51,10 +51,12 @@
 
 \forcsvlist{\DeclareBibliographyCategory}{ref1,ref2,ref3,ref4,ref5,ref6,ref7,ref8,ref9}
 \AtDataInput{%
-  \iffieldundef{refgroup}{}{%
-    \csgdef{reportbibgroup@\thefield{refgroup}}{}%
-    \addtocategory{ref\thefield{refgroup}}{\thefield{entrykey}}%
-  }%
+  \ifnumequal{\value{refsection}}{0}{%
+    \iffieldundef{refgroup}{}{%
+      \csgdef{reportbibgroup@\thefield{refgroup}}{}%
+      \addtocategory{ref\thefield{refgroup}}{\thefield{entrykey}}%
+    }%
+  }{}%
 }
 
 \makeatletter

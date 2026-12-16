@@ -32,6 +32,100 @@
     aftername = {}, runin = false, beforeskip = 0pt, afterskip = 0pt},
 }
 
+% 附呈学位论文独立章节环境（独立章级排版、独立计数器、独立 refsection 仅输出当页脚注，不入文末主要参考文献）
+\fancypagestyle{attachedchap}{%
+  \fancyhf{}
+  \fancyhead[C]{\songti\zihao{-5}已完成学位论文样章：\leftmark}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \fancyfoot[C]{\zihao{5}\thepage}
+}
+\makeatletter
+\newcounter{kaiti@savedchapter}
+\newcounter{kaiti@savedsection}
+\newcounter{kaiti@savedsubsection}
+\newcounter{kaiti@savedsubsubsection}
+\newcounter{kaiti@savedtable}
+\newcounter{kaiti@savedfigure}
+\newenvironment{attachedthesischapter}[1][ref.bib,chap02_extra.bib]{%
+  \clearpage
+  \setcounter{kaiti@savedchapter}{\value{chapter}}%
+  \setcounter{kaiti@savedsection}{\value{section}}%
+  \setcounter{kaiti@savedsubsection}{\value{subsection}}%
+  \setcounter{kaiti@savedsubsubsection}{\value{subsubsection}}%
+  \setcounter{kaiti@savedtable}{\value{table}}%
+  \setcounter{kaiti@savedfigure}{\value{figure}}%
+  \setcounter{chapter}{0}%
+  \setcounter{section}{0}%
+  \setcounter{subsection}{0}%
+  \setcounter{subsubsection}{0}%
+  \setcounter{table}{0}%
+  \setcounter{figure}{0}%
+  \setcounter{secnumdepth}{3}%
+  \renewcommand{\thetable}{\arabic{table}}%
+  \renewcommand{\thefigure}{\arabic{figure}}%
+  \ctexset{
+    chapter = {
+      name = {,、},
+      number = \chinese{chapter},
+      aftername = {},
+      format = \zihao{3}\heiti\centering\thispagestyle{attachedchap},
+      beforeskip = 19.27pt,
+      afterskip = 22.48pt,
+      fixskip = true,
+      break = {},
+    },
+    section = {
+      name = {（,）},
+      number = \chinese{section},
+      aftername = {},
+      format = \zihao{4}\heiti\raggedright,
+      beforeskip = 8.43pt,
+      afterskip = 11.24pt,
+    },
+    subsection = {
+      name = {,.},
+      number = \arabic{subsection},
+      aftername = \space,
+      format = \zihao{-4}\songti\bfseries\raggedright,
+      beforeskip = 3.61pt,
+      afterskip = 3.61pt,
+    },
+    subsubsection = {
+      name = {（,）},
+      number = \arabic{subsubsection},
+      aftername = {},
+      format = \zihao{-4}\songti\bfseries\raggedright,
+      beforeskip = 0pt,
+      afterskip = 0pt,
+    },
+  }%
+  \pagestyle{attachedchap}%
+  \let\kaiti@origchapter\chapter
+  \renewcommand{\chaptermark}[1]{\markboth{\chinese{chapter}、##1}{\chinese{chapter}、##1}}%
+  \renewcommand{\chapter}[1]{%
+    \clearpage
+    \phantomsection
+    \addcontentsline{toc}{subsection}{\hspace{1\ccwd}附：一、##1}%
+    \addtocontents{toc}{\protect\setcounter{tocdepth}{-1}}%
+    \kaiti@origchapter{##1}%
+    \markboth{\chinese{chapter}、##1}{\chinese{chapter}、##1}%
+  }%
+  \begin{refsection}[#1]%
+}{%
+  \end{refsection}%
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}%
+  \clearpage
+  \setcounter{chapter}{\value{kaiti@savedchapter}}%
+  \setcounter{section}{\value{kaiti@savedsection}}%
+  \setcounter{subsection}{\value{kaiti@savedsubsection}}%
+  \setcounter{subsubsection}{\value{kaiti@savedsubsubsection}}%
+  \setcounter{table}{\value{kaiti@savedtable}}%
+  \setcounter{figure}{\value{kaiti@savedfigure}}%
+  \setcounter{secnumdepth}{4}%
+  \pagestyle{plain}%
+}
+\makeatother
+
 \begin{document}
 \thispagestyle{empty}
 \pdfbookmark[0]{中文封面}{proposal-cover}

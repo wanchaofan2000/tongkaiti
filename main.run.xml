@@ -85,6 +85,7 @@
     </requires>
     <requires type="editable">
       <file>ref.bib</file>
+      <file>chap02_extra.bib</file>
     </requires>
   </external>
 </requests>

@@ -49,13 +49,38 @@
 \contentsline {section}{\numberline {四、}学位论文工作计划}{27}{section*.173}%
 \contentsline {subsection}{\numberline {（一）}研究计划时间安排}{27}{subsection*.174}%
 \contentsline {subsection}{\numberline {（二）}已完成的部分工作}{27}{subsection*.176}%
-\contentsline {section}{\numberline {五、}主要参考文献}{28}{section*.181}%
-\contentsline {subsection}{\numberline {（一）}马克思主义经典文献}{28}{subsection*.182}%
-\contentsline {subsection}{\numberline {（二）}中文专著类文献}{28}{subsection*.183}%
-\contentsline {subsection}{\numberline {（三）}中文期刊类文献}{28}{subsection*.184}%
-\contentsline {subsection}{\numberline {（四）}电子资源类文献}{30}{subsection*.185}%
-\contentsline {subsection}{\numberline {（五）}外文专著、文献及译著}{31}{subsection*.186}%
-\contentsline {subsubsection}{\numberline {1.}外文专著}{31}{subsubsection*.187}%
-\contentsline {subsubsection}{\numberline {2.}外文文献}{31}{subsubsection*.188}%
-\contentsline {subsubsection}{\numberline {3.}译著}{33}{subsubsection*.189}%
+\contentsline {subsection}{\hspace {1\ccwd }附：一、弱连接交往与大学生价值观的概念界定及理论基础}{28}{section*.181}%
+\setcounter {tocdepth}{-1}
+\contentsline {chapter}{\numberline {一、\hspace {.3em}}弱连接交往与大学生价值观的概念界定及理论基础}{28}{chapter*.182}%
+\contentsline {section}{\numberline {（一）}弱连接交往的概念界定}{28}{section*.183}%
+\contentsline {subsection}{\numberline {1.}弱连接交往的内涵与判定边界}{28}{subsection*.184}%
+\contentsline {subsubsection}{\numberline {（1）}弱连接交往的内涵与识别标准}{28}{subsubsection*.185}%
+\contentsline {subsubsection}{\numberline {（2）}三类交往形态的边界辨析}{29}{subsubsection*.189}%
+\contentsline {subsection}{\numberline {2.}当代大学生弱连接交往的基本特征}{30}{subsection*.191}%
+\contentsline {subsection}{\numberline {3.}当代大学生弱连接交往的主要类型}{31}{subsection*.192}%
+\contentsline {subsubsection}{\numberline {（1）}兴趣社群交往}{31}{subsubsection*.193}%
+\contentsline {subsubsection}{\numberline {（2）}跨校备考与求职互助}{32}{subsubsection*.194}%
+\contentsline {subsubsection}{\numberline {（3）}校园“搭子”交往}{32}{subsubsection*.195}%
+\contentsline {subsubsection}{\numberline {（4）}平时联系较少的亲属往来}{32}{subsubsection*.196}%
+\contentsline {section}{\numberline {（二）}大学生价值观的内涵界定}{32}{section*.198}%
+\contentsline {subsection}{\numberline {1.}大学生价值观的内涵与阶段特征}{33}{subsection*.199}%
+\contentsline {subsubsection}{\numberline {（1）}价值观与大学生价值观的基本内涵}{33}{subsubsection*.200}%
+\contentsline {subsubsection}{\numberline {（2）}当代大学生价值观的成长阶段特征}{34}{subsubsection*.207}%
+\contentsline {subsection}{\numberline {2.}马克思主义价值观与社会主义核心价值观的育人指向}{35}{subsection*.209}%
+\contentsline {subsection}{\numberline {3.}价值观与公民道德在社会生活领域的内在统一}{36}{subsection*.219}%
+\contentsline {section}{\numberline {（三）}弱连接交往影响大学生价值观的理论基础}{38}{section*.225}%
+\contentsline {subsection}{\numberline {1.}马克思主义社会关系与人的全面发展理论}{38}{subsection*.226}%
+\contentsline {subsection}{\numberline {2.}习近平关于青年价值观教育的重要论述}{39}{subsection*.235}%
+\contentsline {subsection}{\numberline {3.}思想政治教育环境与价值观形成理论}{41}{subsection*.245}%
+\contentsline {subsection}{\numberline {4.}社会学弱关系与日常交往互动理论}{42}{subsection*.249}%
+\setcounter {tocdepth}{2}
+\contentsline {section}{\numberline {五、}主要参考文献}{45}{section*.264}%
+\contentsline {subsection}{\numberline {（一）}马克思主义经典文献}{45}{subsection*.265}%
+\contentsline {subsection}{\numberline {（二）}中文专著类文献}{45}{subsection*.266}%
+\contentsline {subsection}{\numberline {（三）}中文期刊类文献}{45}{subsection*.267}%
+\contentsline {subsection}{\numberline {（四）}电子资源类文献}{47}{subsection*.268}%
+\contentsline {subsection}{\numberline {（五）}外文专著、文献及译著}{48}{subsection*.269}%
+\contentsline {subsubsection}{\numberline {1.}外文专著}{48}{subsubsection*.270}%
+\contentsline {subsubsection}{\numberline {2.}外文文献}{48}{subsubsection*.271}%
+\contentsline {subsubsection}{\numberline {3.}译著}{50}{subsubsection*.272}%
 \contentsfinish 
